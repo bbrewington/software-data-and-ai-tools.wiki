@@ -24,13 +24,21 @@ Data Warehouse & Metrics logic used to be locked up inside BI tools, and therefo
 
 ## Version 1: Table Relationships, Metrics in BI Tool
 
+Graph Notes:
+- It's a mess...lots of redundant metrics & table joining logic
+
 ```mermaid
 graph LR;
-    BigQuery-->Tableau Custom SQL;
-    Tableau Custom SQL-->Tableau Data Source;
-    Tableau Data Source-->Tableau Dashboard;
+    BigQuery-->BI_Custom_SQL;
+    BI_Custom_SQL-->BI_Data_Source;
+    BI_Data_Source-->BI_Dashboard;
+    BI_Metrics_Logic-->BI_Data_Source;
+    BigQuery-->Data_Warehouse_SQL;
+    BigQuery-->ML_Tools;
+    ML_Metrics_Logic-->ML_Tools;
 ```
 
+How things work at this stage:
 - Bunch of data in a warehouse (e.g. BigQuery) that was all raw
 - BI tools do everything: 1) Define relationships between data, and 2) Define metrics on top of these relationships
 - Example: Turning list of purchases into revenue metric
@@ -45,13 +53,22 @@ graph LR;
 
 ## Version 2: Table Relationships in dbt, Metrics in BI Tool
 
+Graph Notes
+- No more Custom SQL...dbt is handling the modeling logic (so ML Tools & BI Data Sources can refer to same source of truth)
+- Metrics logic still locked away in BI tool (so ML tools have to redo it)
+
 ```mermaid
 graph LR;
-    BigQuery<-->dbt;
-    BigQuery-->Tableau Data Source;
-    Tableau Data Source-->Tableau Dashboard;
+    BigQuery-->BI_Data_Source;
+    BI_Metrics_Logic-->BI_Data_Source;
+    BI_Data_Source-->BI_Dashboard;
+    BigQuery-->dbt;
+    dbt-->BigQuery;
+    BigQuery-->ML_Tools;
+    ML_Metrics_Logic-->ML_Tools;
 ```
 
+How things work at this stage:
 - dbt pulled the first part out
   - What if instead of defining those relationships in a BI tool, you defined them in a way so it's actually clean in the data warehouse? (e.g. dim_purchases & dim_customers)
     - Modeling logic is well-defined before getting into a consumption tool
@@ -64,21 +81,24 @@ graph LR;
 
 ## Version 3: Table Relationships, Metrics Layer in dbt
 
+Graph Notes:
+- "dbt" means the data warehousing logic that dbt is doing (essentially everything before the metrics layer)
+- Everything is now connected with dbt as the glue
+
 ```mermaid
 graph LR;
-    BigQuery<-->dbt;
-    BigQuery-->metrics layer;
-    metrics layer-->Tableau Dashboard;
-    metrics layer-->Tableau Data Source;
-    metrics layer-->ML Tools;
-    metrics layer-->External Vendor's DW;
+    BigQuery-->dbt;
+    dbt-->BigQuery;
+    BigQuery-->dbt_metrics_layer;
+    dbt_metrics_layer-->BI_Dashboard;
+    dbt_metrics_layer-->BI_Data_Source;
+    dbt_metrics_layer-->ML_Tools;
 ```
 
-(note: at time of writing this, dbt is planning on announcing their metrics layer at Coalesce conf Oct 2022, and for now they've published metrics in beta)
-
-Thesis of metrics layer: **"What if we put the metric logic further upstream from consumption, so downstream tools can use it?"**
-
-Here's docs on dbt's version: ["dbt: Metrics"](https://docs.getdbt.com/docs/building-a-dbt-project/metrics)
+How things work at this stage:
+- Thesis of metrics layer: **"What if we put the metric logic further upstream from consumption, so downstream tools can use it?"**
+- Here's docs on dbt's version: ["dbt: Metrics"](https://docs.getdbt.com/docs/building-a-dbt-project/metrics)
+- note: at time of writing this, dbt is planning on announcing their metrics layer at Coalesce conf Oct 2022, and for now they've published metrics in beta
 
 ### Cool Use Cases
 - Now, can ask questions like, "Show me Daily Active Users by Region, by Quarter"; "Show me % Change in Revenue, by Sales Manager, by Week"
