@@ -1,5 +1,3 @@
-# Podcast Notes - Analytics Power Hour #190: Metrics Layer
-
 ## Episode Info
 
 [Analytics Power Hour Episode #190: I See Your Data Layer And Raise You A Metrics Layer](https://analyticshour.io/2022/04/05/190-i-see-your-data-layer-and-raise-you-a-metrics-layer-with-benn-stancil/)
