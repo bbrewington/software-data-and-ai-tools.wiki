@@ -34,7 +34,7 @@ Where to download & install R: https://cran.r-project.org/
     data(flea)
     ggpairs(flea, columns = 2:4, ggplot2::aes(color=species))
     ```
-    ![](https://github.com/bbrewington/data-tools/wiki-assets/ggpairs_example1.png)
+    ![](https://github.com/bbrewington/data-tools/blob/main/wiki-assets/ggpairs_example1.png)
   - [`visdat`](https://cran.r-project.org/web/packages/visdat/vignettes/using_visdat.html): View visual representation of entire data frame at once, highlighting data types and missing data via color
 
     ```R
@@ -42,5 +42,5 @@ Where to download & install R: https://cran.r-project.org/
     data(typical_data)
     vis_dat(typical_data, sort_type = FALSE)
     ```
-    ![](https://github.com/bbrewington/data-tools/wiki-assets/visdat.png)
+    ![](https://github.com/bbrewington/data-tools/blob/main/wiki-assets/visdat.png)
   - TODO: I always forget the name of the tool, but there's a really cool, easy way to get summary stats of each column of a data frame in a very command-line friendly output format
