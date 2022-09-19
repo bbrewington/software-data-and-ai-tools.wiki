@@ -2,7 +2,7 @@ Have always wanted to collect a reference guide for interpreting the 4 regressio
 
 ## Definitions & Notation
 
-- Fitted, $\hat{y}$
+- Fitted, $\hat{y_{i}}$
 - Residuals, $e_{i}$ = $observed_{i} - fitted_{i}$ = $y_{i} - \hat{y_{i}}$
 - Standardized Residuals, $r_{i}$: residual divided by estimate of its standard deviation<br>
 $r_{i} = \frac{e_{i}}{\sqrt{MSE * (1 - h_{ii})}}$
@@ -12,7 +12,7 @@ $r_{i} = \frac{e_{i}}{\sqrt{MSE * (1 - h_{ii})}}$
 
 ### Using the Plot
 
-- **X Axis**: Fitted Values, $\hat{y}$
+- **X Axis**: Fitted Values, $\hat{y_{i}}$
 - **Y Axis**: Residuals, $e_{i}$
 - **What it Shows / How to Use**:
   - Shows whether linearity holds (i.e. mean of residual ~ 0 over whole x axis) --> visually, red line is near dashed line
@@ -58,10 +58,9 @@ Likely Normal (Pass) vs. Likely Non-Normal (Fail) (source: [[2]](#2))
 
 ### Using the Plot
 
-- **X Axis**:
-- **Y Axis**:
+- **X Axis**: Fitted Values, $\hat{y_{i}}$
+- **Y Axis**: Square Root of Standardized Residuals, $\sqrt{r_{i}}$
 - **What it Shows / How to Use**:
-  - fitted values of regression model along x-axis and $\sqrt{standardized residuals}$
   - Verify red line is ~ horizontal (shows homoskedasticity, use above hypothesis test if needed)
   - Verify no clear pattern among residuals - should be randomly scattered around red line with equal variability at all fitted values
 
