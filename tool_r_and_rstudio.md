@@ -6,7 +6,7 @@
 Where to download & install R: https://cran.r-project.org/
 ---
 
-## My Favorite R Packages
+## My Favorite R Packages / Tools
 
 - [tidyverse](https://www.tidyverse.org/): Collection of packages (that itself can be installed as a package) designed for data science.  All packages share an underlying design philosophy, grammar, and data structures
   - dplyr
@@ -44,3 +44,6 @@ Where to download & install R: https://cran.r-project.org/
     ```
     ![](https://github.com/bbrewington/data-tools/blob/main/wiki-assets/visdat.png)
   - TODO: I always forget the name of the tool, but there's a really cool, easy way to get summary stats of each column of a data frame in a very command-line friendly output format
+
+- Task: Building Linear Models
+  - See page in this wiki, "Data-Analysis: How to Interpret Regression Summary Plots (in R)" ([link](https://github.com/bbrewington/data-tools/wiki/Data-Analysis:-How-to-Interpret-Regression-Summary-Plots-(in-R)))
