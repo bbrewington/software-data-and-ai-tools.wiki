@@ -95,8 +95,10 @@ graph LR;
 
 How things work at this stage:
 - Thesis of metrics layer: **"What if we put the metric logic further upstream from consumption, so downstream tools can use it?"**
-- Here's docs on dbt's version: ["dbt: Metrics"](https://docs.getdbt.com/docs/building-a-dbt-project/metrics)
-- note: at time of writing this, dbt is planning on announcing their metrics layer at Coalesce conf Oct 2022, and for now they've published metrics in beta
+- Alternatives
+  - [dbt: Metrics](https://docs.getdbt.com/docs/building-a-dbt-project/metrics)
+    - note: at time of writing this, dbt is planning on announcing their metrics layer at Coalesce conf Oct 2022, and for now they've published metrics in beta
+  - [Transform.co's MetricFlow](https://docs.transform.co/docs/overview/metricflow-overview)
 
 ### Cool Use Cases
 - Now, can ask questions like, "Show me Daily Active Users by Region, by Quarter"; "Show me % Change in Revenue, by Sales Manager, by Week"
