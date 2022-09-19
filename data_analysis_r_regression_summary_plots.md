@@ -13,9 +13,11 @@ $r_{i} = \frac{e_{i}}{\sqrt{MSE * (1 - h_{ii})}}$
 ### Examples
 
 Example 1: Visual Pass vs. Fail (source: [[2]](#2))
+
 ![](https://github.com/bbrewington/data-tools/blob/main/wiki-assets/uva_library_reg_plot_residuals_vs_fitted.jpeg)
 
 Example 2: Seemingly quadratic pattern w/ some pretty extreme outliers (source: [[3]](#3))
+
 ![](https://github.com/bbrewington/data-tools/blob/main/wiki-assets/boosted_ml_boston_residuals_fitted.png)
 
 ```R
@@ -57,9 +59,11 @@ Likely Normal (Pass) vs. Likely Non-Normal (Fail) (source: [[2]](#2))
 ### Examples
 
 Example 1: Visual Pass vs. Fail (source: [[2]](#2))
+
 ![](https://github.com/bbrewington/data-tools/blob/main/wiki-assets/uva_library_reg_plot_scale_location.jpeg)
 
 Example 2: Boston dataset from above (source: [[4]](#4))
+
 ![](https://github.com/bbrewington/data-tools/blob/main/wiki-assets/boosted_ml_boston_scale_location.png)
 
 Taking the Boston Housing data from Example 2 and formally test homoskedasticity, via a Breusch Pagan Test
@@ -92,6 +96,7 @@ BP = 30.934, df = 4, p-value = 3.158e-06
 ### Examples
 
 Visual Pass vs. Fail (source: [[2]](#2))
+
 ![](https://github.com/bbrewington/data-tools/blob/main/wiki-assets/uva_library_reg_plot_residuals_vs_leverage.jpeg)
 
 ### Using the Plot
