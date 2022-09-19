@@ -10,6 +10,15 @@ $r_{i} = \frac{e_{i}}{\sqrt{MSE * (1 - h_{ii})}}$
 
 ## Residuals vs. Fitted
 
+### Using the Plot
+
+- **X Axis**: Fitted Values, $\hat{y}$
+- **Y Axis**: Residuals, $e_{i}$
+- **What it Shows / How to Use**:
+  - Shows whether linearity holds (i.e. mean of residual ~ 0 over whole x axis) --> visually, red line is near dashed line
+  - Shows whether homoskedasticity holds (spread of residuals should be approximately the same over whole x axis)
+  - Shows if there are outliers (labeled as numbered points)
+
 ### Examples
 
 Example 1: Visual Pass vs. Fail (source: [[2]](#2))
@@ -26,24 +35,9 @@ data(BostonHousing)
 plot(lm(medv ~ crim + rm + tax + lstat, data = BostonHousing))
 ```
 
-### Using the Plot
-
-- **X Axis**: Fitted Values, $\hat{y}$
-- **Y Axis**: Residuals, $e_{i}$
-- **What it Shows / How to Use**:
-  - Shows whether linearity holds (i.e. mean of residual ~ 0 over whole x axis) --> visually, red line is near dashed line
-  - Shows whether homoskedasticity holds (spread of residuals should be approximately the same over whole x axis)
-  - Shows if there are outliers (labeled as numbered points)
-
 ---
 
 ## Q-Q Plot
-
-### Examples
-
-Likely Normal (Pass) vs. Likely Non-Normal (Fail) (source: [[2]](#2))
-
-![](https://github.com/bbrewington/data-tools/blob/main/wiki-assets/uva_library_reg_plot_normal_qq.jpeg)
 
 ### Using the Plot
 
@@ -52,9 +46,24 @@ Likely Normal (Pass) vs. Likely Non-Normal (Fail) (source: [[2]](#2))
 - **What it Shows / How to Use**:
   - **Reference Line** - Y = X; this is what we compare the scatterplot against.  Plot follows diagonal if Y Axis & X Axis quantiles are from same distribution
 
+### Examples
+
+Likely Normal (Pass) vs. Likely Non-Normal (Fail) (source: [[2]](#2))
+
+![](https://github.com/bbrewington/data-tools/blob/main/wiki-assets/uva_library_reg_plot_normal_qq.jpeg)
+
 ---
 
 ## Scale-Location Plot
+
+### Using the Plot
+
+- **X Axis**:
+- **Y Axis**:
+- **What it Shows / How to Use**:
+  - fitted values of regression model along x-axis and $\sqrt{standardized residuals}$
+  - Verify red line is ~ horizontal (shows homoskedasticity, use above hypothesis test if needed)
+  - Verify no clear pattern among residuals - should be randomly scattered around red line with equal variability at all fitted values
 
 ### Examples
 
@@ -80,24 +89,9 @@ data:  model
 BP = 30.934, df = 4, p-value = 3.158e-06
 ```
 
-### Using the Plot
-
-- **X Axis**:
-- **Y Axis**:
-- **What it Shows / How to Use**:
-  - fitted values of regression model along x-axis and $\sqrt{standardized residuals}$
-  - Verify red line is ~ horizontal (shows homoskedasticity, use above hypothesis test if needed)
-  - Verify no clear pattern among residuals - should be randomly scattered around red line with equal variability at all fitted values
-
 ---
 
 ## Residuals vs. Leverage Plot
-
-### Examples
-
-Visual Pass vs. Fail (source: [[2]](#2))
-
-![](https://github.com/bbrewington/data-tools/blob/main/wiki-assets/uva_library_reg_plot_residuals_vs_leverage.jpeg)
 
 ### Using the Plot
 
@@ -106,6 +100,12 @@ Visual Pass vs. Fail (source: [[2]](#2))
 - **What it Shows / How to Use**
   - Lets us identify influential observations in the regression model
   - If any point falls outside of Cook's distance (red dashed lines, typically labeled 0.5, 1.0, ...), then consider that an influential observation and investigate it further
+
+### Examples
+
+Visual Pass vs. Fail (source: [[2]](#2))
+
+![](https://github.com/bbrewington/data-tools/blob/main/wiki-assets/uva_library_reg_plot_residuals_vs_leverage.jpeg)
 
 ---
 
