@@ -43,7 +43,7 @@ Where to download & install R: https://cran.r-project.org/
     vis_dat(typical_data, sort_type = FALSE)
     ```
     ![](https://github.com/bbrewington/data-tools/blob/main/wiki-assets/visdat.png)
-  - TODO: I always forget the name of the tool, but there's a really cool, easy way to get summary stats of each column of a data frame in a very command-line friendly output format
+  - [`skimr`](https://cran.r-project.org/web/packages/skimr/vignettes/skimr.html): simple to use summary function that can be used with pipes and displays nicely in the console (with cool little sparkline histograms)
 
 - Task: Building Linear Models
   - See page in this wiki, "Data-Analysis: How to Interpret Regression Summary Plots (in R)" ([link](https://github.com/bbrewington/data-tools/wiki/Data-Analysis:-How-to-Interpret-Regression-Summary-Plots-(in-R)))
