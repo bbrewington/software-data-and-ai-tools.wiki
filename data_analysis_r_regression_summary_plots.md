@@ -56,10 +56,10 @@ Likely Normal (Pass) vs. Likely Non-Normal (Fail) (source: [[2]](#2))
 
 ### Examples
 
-Example 1: Good vs. Bad (source: [[2]](#2))
+Example 1: Visual Pass vs. Fail (source: [[2]](#2))
 ![](https://github.com/bbrewington/data-tools/blob/main/wiki-assets/uva_library_reg_plot_scale_location.jpeg)
 
-Example 2: Boston dataset from above, again (source: [[4]](#4))
+Example 2: Boston dataset from above (source: [[4]](#4))
 ![](https://github.com/bbrewington/data-tools/blob/main/wiki-assets/boosted_ml_boston_scale_location.png)
 
 Taking the Boston Housing data from Example 2 and formally test homoskedasticity, via a Breusch Pagan Test
@@ -80,7 +80,7 @@ BP = 30.934, df = 4, p-value = 3.158e-06
 
 - **X Axis**:
 - **Y Axis**:
-- **What it shows / How to Use**:
+- **What it Shows / How to Use**:
   - fitted values of regression model along x-axis and $\sqrt{standardized residuals}$
   - Verify red line is ~ horizontal (shows homoskedasticity, use above hypothesis test if needed)
   - Verify no clear pattern among residuals - should be randomly scattered around red line with equal variability at all fitted values
@@ -98,7 +98,7 @@ Visual Pass vs. Fail (source: [[2]](#2))
 
 - **X Axis**: Leverage, $h_{ii}$
 - **Y Axis**: Standardized Residuals, $r_{i}$
-- **What it shows / How to Use**
+- **What it Shows / How to Use**
   - Lets us identify influential observations in the regression model
   - If any point falls outside of Cook's distance (red dashed lines, typically labeled 0.5, 1.0, ...), then consider that an influential observation and investigate it further
 
