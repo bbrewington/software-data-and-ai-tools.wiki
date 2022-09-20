@@ -30,7 +30,7 @@ Where to download & install R: https://cran.r-project.org/
   - [`GGally::ggpairs`](https://www.rdocumentation.org/packages/GGally/versions/1.5.0/topics/ggpairs)
 
     ```R
-    library(GGpairs)
+    library(GGally)
     data(flea)
     ggpairs(flea, columns = 2:4, ggplot2::aes(color=species))
     ```
