@@ -6,6 +6,8 @@ https://docs.pytest.org/
 
 ## Why Use It?
 
+As data scientists & data engineers, we need to build an error-free, well-tested, and reliable data pipeline that does not break in production.  That's REALLY hard to do & maintain without automated testing
+
 (these points taken from [guru99.com > pytest-tutorial](https://www.guru99.com/pytest-tutorial.html))
 
 - Very easy to start with because of its simple and easy syntax.
