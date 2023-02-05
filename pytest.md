@@ -1,6 +1,27 @@
-- [Quick & Dirty Pytest Cookbook (by Felipe Zapata)](https://blog.esciencecenter.nl/a-quick-and-dirty-pytest-cookbook-58051a2980c3)
+## Overview & Key Links
 
-- [PyData: Unit Testing for Data Scientists (Hanna Torrence)](https://www.youtube.com/watch?v=Da-FL_1i6ps)
+The pytest framework makes it easy to write small, readable tests, and can scale to support complex functional testing for applications and libraries
+
+https://docs.pytest.org/
+
+## Why Use It?
+
+(these points taken from [guru99.com > pytest-tutorial](https://www.guru99.com/pytest-tutorial.html))
+
+- Very easy to start with because of its simple and easy syntax.
+- Can run tests in parallel.
+- Can run a specific test or a subset of tests
+- Automatically detect tests
+- Skip tests
+- Open source
+
+## Examples & Tutorial Notes
+
+- [Pytest for dbt macros](https://pytest-dbt-core.readthedocs.io/en/latest/)
+- [Quick & Dirty Pytest Cookbook (by Felipe Zapata)](https://blog.esciencecenter.nl/a-quick-and-dirty-pytest-cookbook-58051a2980c3)
+- [pytest-docker-compose](https://pypi.org/project/pytest-docker-compose/): manages containers used in integration tests
+- [pytest-eucalyptus](https://pypi.org/project/pytest-eucalyptus/): BDD plugin for pytest (parses Gherkin statements into test cases)
+- PyData talk: [Unit Testing for Data Scientists (Hanna Torrence)](https://www.youtube.com/watch?v=Da-FL_1i6ps)
   - [01:10](https://www.youtube.com/watch?v=Da-FL_1i6ps&t=70s) Outline of testing
   - [02:05](https://www.youtube.com/watch?v=Da-FL_1i6ps&t=125s) Benefits of unit Testing
   - [03:20](https://www.youtube.com/watch?v=Da-FL_1i6ps&t=200s) Why people do not write unit test
