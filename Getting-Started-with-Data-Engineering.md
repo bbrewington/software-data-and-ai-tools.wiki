@@ -14,10 +14,12 @@ And if you haven't read it yet, I'd start with Joe Reis & Matt Housley's book [F
 - Start here - [SQL](https://roadmap.sh/sql)
 - Free BigQuery training: https://cloud.google.com/blog/topics/training-certifications/free-google-cloud-bigquery-training
 - Free Snowflake training: https://www.snowflake.com/en/resources/learn/training/
+- Free Databricks training: https://www.databricks.com/resources/webinar/learn-databricks-sql-from-the-experts
 
 **Step 2: Try using SQL**:
 - [BigQuery](https://console.cloud.google.com/) – has pretty generous free tier and lots of public datasets to query
 - [Snowflake](https://snowflake.com/) – has 14 day free trial
+- [Databricks(https://www.databricks.com/try-databricks) - has 14 day free trial
 
 ### Python
 
