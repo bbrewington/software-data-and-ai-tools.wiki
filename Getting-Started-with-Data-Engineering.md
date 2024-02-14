@@ -19,7 +19,7 @@ And if you haven't read it yet, I'd start with Joe Reis & Matt Housley's book [F
 **Step 2: Try using SQL**:
 - [BigQuery](https://console.cloud.google.com/) – has pretty generous free tier and lots of public datasets to query
 - [Snowflake](https://snowflake.com/) – has 14 day free trial
-- [Databricks(https://www.databricks.com/try-databricks) - has 14 day free trial
+- [Databricks](https://www.databricks.com/try-databricks) - has 14 day free trial
 
 ### Python
 
