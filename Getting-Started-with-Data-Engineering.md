@@ -1,3 +1,9 @@
+## Intro
+
+Welcome to the "Getting Started in Data Engineering" wiki! This guide is designed to equip aspiring data engineers with the knowledge and tools they need to get started in this exciting field. Whether you're a complete beginner or looking to brush up on your skills, this wiki will provide you with a solid foundation.
+
+And if you haven't read it yet, I'd start with Joe Reis & Matt Housley's book [Fundamantals of Data Engineering](https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/).  That one tends to create lightbulb moments to see how everything fits together
+
 ## Languages & Tools
 
 ### SQL
