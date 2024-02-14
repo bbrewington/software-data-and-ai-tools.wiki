@@ -2,12 +2,16 @@
 
 ### SQL
 
+**Why You Need It**: SQL is the foundational language for interacting with relational databases, which are the heart of storing and organizing structured data. Data engineers use SQL to query, extract, and manipulate data for various tasks like building pipelines and populating data warehouses.
+
 - Try out BigQuery (https://console.cloud.google.com/ – has pretty generous free tier)
 - Try out Snowflake (https://snowflake.com/ – has 14 day free trial)
 
 ### Python
 
-- Go look at how other people do data viz: https://www.kaggle.com/code
+**Why You Need It**: A versatile language widely used in data engineering for data cleaning, transformation, scripting, and automation. Its vast ecosystem of libraries like pandas, NumPy, and scikit-learn simplifies data analysis and manipulation. Also, pytest is an awesome framework for unit testing. You should be doing unit testing.
+
+- Go look at how other people do data viz: https://www.kaggle.com/code & 
 - [roadmap.sh > Python](https://roadmap.sh/python): The site roadmaps.sh is an incredible visual learning journey framework (kind of like [scikit-learn's Choose the right estimator](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)).  I've used this Python one, as well as these: [DevOps](https://roadmap.sh/devops), [AI & Data Scientist](https://roadmap.sh/ai-data-scientist), [MLOps](https://roadmap.sh/mlops), [SQL](https://roadmap.sh/sql), [Software Design & Architecture](https://roadmap.sh/software-design-architecture) 
 - Al Sweigart’s books
   - [Automate The Boring Stuff With Python](https://www.automatetheboringstuff.com) - free online book that is an incredible resource for someone brand-new to Python (especially if they're a Windows user)
@@ -16,20 +20,21 @@
 
 ### Orchestration
 
-To enhance your data engineering and workflow automation skills, consider exploring the following tools, each offering unique features for data pipeline orchestration.  Think of these as tools & frameworks to help you string a bunch of API calls, SQL queries, and Python scripts together in a [DAG](https://en.wikipedia.org/wiki/Directed_acyclic_graph)
+**Why You Need It**: Data pipelines involve multiple steps and data sources. Orchestration tools help visualize, schedule, and automate these workflows, ensuring tasks run in the right order and at the right time - leading to higher trust in the end product. Data Engineering pipelines tend to be ["DAGs" (Directed Acyclic Graph)](https://en.wikipedia.org/wiki/Directed_acyclic_graph) - basically a left-to-right branching flow. Orchestrators manage DAGs to make sure everything runs successfully in order
 
-- [dbt (Data Build Tool)](http://www.getdbt.com): dbt enables analytics engineers to transform data in their warehouse more effectively by defining data models, testing data integrity, and documenting processes. Its core functionality allows you to write SQL code to transform your data and then schedule and automate these transformations
-- [Airbyte](https://airbyte.com): An open-source data integration platform, Airbyte allows you to consolidate your data from various sources into a single data warehouse. It provides a wide range of pre-built connectors for databases, SaaS applications, and more, facilitating easy and efficient data integration
-- [Airflow](https://airflow.apache.org): Developed by Airbnb, Apache Airflow is a platform to programmatically author, schedule, and monitor workflows. Use Airflow to orchestrate complex computational workflows, ensuring each task is executed in the right order and at the right time
+* [dbt (Data Build Tool)](http://www.getdbt.com): Write & schedule SQL transformations, test data integrity, document processes. Its core functionality allows you to write SQL code to transform your data and then schedule and automate these transformations
+* [Airbyte](https://airbyte.com): Consolidate data from various sources into one warehouse with pre-built connectors for databases, SaaS apps, and more
+* [Airflow](https://airflow.apache.org): Programmatically author, schedule, & monitor complex workflows
   - See [Airflow Ecosystem](https://airflow.apache.org/ecosystem/) for options of hosted Airflow (hint, you're probably not going to want to host it yourself unless you want to go real deep into Software Engineering)
-- [Dagster](https://dagster.io): an open-source data orchestrator for machine learning, analytics, and ETL pipelines. It focuses on the development, production, and observation of data workflows, offering a rich development environment and tools for testing and monitoring. Its design philosophy emphasizes code quality, reusability, and the operational aspects of data workflows
-- [Prefect](https://prefect.io): Similar to Apache Airflow, Prefect is a newer workflow management system designed for modern infrastructure. It focuses on solving more complex orchestration problems, such as dynamic workflow generation and execution, with an emphasis on ease of use and reliability. Prefect offers both cloud and on-premises solutions to suit different needs
+* [Dagster](https://dagster.io): Open-source orchestrator for ML, analytics & ETL pipelines, prioritizing code quality & reusability.
+  - See this "Dagster vs. Others" page for their thoughts on when & why to use it: https://dagster.io/vs
+* [Prefect](https://prefect.io): Modern workflow management for complex tasks, emphasizing ease of use & reliability. Has dynamic workflow generation & execution - offers both cloud & on-premise options.
 
 ### Data Quality
 
-Maintaining high data quality is crucial for any organization to make accurate decisions and gain insights from their data. Here are tools specifically designed to help you ensure the integrity and reliability of your data:
+**Why You Need It**: High-quality data is crucial for accurate insights and decision-making. These tools allow data engineers to define, test, and monitor data quality standards, ensuring data integrity and reliability throughout the pipeline.
 
-- dbt (Data Build Tool): As mentioned in the "Orchestration" section, dbt also plays a significant role in data quality. It enables you to test and document your data transformations, ensuring that your data models are reliable and up to standards. dbt's testing capabilities allow you to automatically verify the integrity of your data as part of your transformation workflows.
+- dbt (Data Build Tool): As mentioned in the ["Orchestration"](#Orchestration) section, dbt also plays a significant role in data quality. It enables you to test and document your data transformations, ensuring that your data models are reliable and up to standards. dbt's testing capabilities allow you to automatically verify the integrity of your data as part of your transformation workflows.
 - [Datafold](https://www.datafold.com): a tool designed to help data teams manage the quality and reliability of their data. It offers features like data diff, which allows you to compare datasets before and after changes, ensuring that code changes do not introduce unexpected data issues. This tool is particularly useful for confirming successful data migrations and understanding the impact of code changes on your data
   - Datafold created a free open source tool, [data-diff](https://www.datafold.com/open-source-data-diff) - great tool for testing changes to tables and for doing before-and-after tests in database migrations (e.g. SQL Server to Snowflake)
 - Great Expectations: An open-source data validation framework that allows you to write assertions about your data. It helps data teams eliminate pipeline debt, through data testing, documentation, and profiling. It integrates with modern data stacks and provides a robust suite of features for validating, documenting, and profiling your data to ensure its quality
