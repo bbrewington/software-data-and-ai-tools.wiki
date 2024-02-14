@@ -39,14 +39,16 @@
 
 ### Data Quality
 
-**Why You Need It**: High-quality data is crucial for accurate insights and decision-making. These tools allow data engineers to define, test, and monitor data quality standards, ensuring data integrity and reliability throughout the pipeline.
+**Why You Need It**: Dirty data leads to bad decisions. Data engineers use these tools to define, test, and monitor data quality standards, ensuring reliable insights.
 
-- dbt (Data Build Tool): As mentioned in the ["Orchestration"](#Orchestration) section, dbt also plays a significant role in data quality. It enables you to test and document your data transformations, ensuring that your data models are reliable and up to standards. dbt's testing capabilities allow you to automatically verify the integrity of your data as part of your transformation workflows.
-- [Datafold](https://www.datafold.com): a tool designed to help data teams manage the quality and reliability of their data. It offers features like data diff, which allows you to compare datasets before and after changes, ensuring that code changes do not introduce unexpected data issues. This tool is particularly useful for confirming successful data migrations and understanding the impact of code changes on your data
-  - Datafold created a free open source tool, [data-diff](https://www.datafold.com/open-source-data-diff) - great tool for testing changes to tables and for doing before-and-after tests in database migrations (e.g. SQL Server to Snowflake)
-- Great Expectations: An open-source data validation framework that allows you to write assertions about your data. It helps data teams eliminate pipeline debt, through data testing, documentation, and profiling. It integrates with modern data stacks and provides a robust suite of features for validating, documenting, and profiling your data to ensure its quality
-  - There's a dbt package inspired by it: [dbt-expectations](https://hub.getdbt.com/calogica/dbt_expectations/latest/) - allows dbt users to deploy GE-like tests in their data warehouse directly from dbt, vs having to add another integration with their data warehouse
-- [Soda](https://soda.io): An open-source data reliability tool that allows you to monitor, validate, and document your data quality. Soda provides an easy way to write checks on your data in plain SQL or through a Python-based [DSL (Domain-Specific Language)](https://en.wikipedia.org/wiki/Domain-specific_language), offering alerts and insights into your data's health directly within your existing data workflows.
+Tools:
+
+- dbt (Data Build Tool): As mentioned in the ["Orchestration"](#Orchestration) section, dbt also plays a significant role in data quality. dbt's testing enables automatic verification of data integrity and freshness
+- [Datafold](https://www.datafold.com): Track data changes, compare datasets, ensure code changes don't break things.
+  - Also offers free open-source tool [data-diff](https://www.datafold.com/open-source-data-diff) for table comparisons and migration testing.
+- [Great Expectations](https://greatexpectations.io/): Framework for writing assertions about your data, promoting data testing, documentation, and profiling.
+  - Consider [dbt-expectations](https://hub.getdbt.com/calogica/dbt_expectations/latest) package for deploying GE-like tests directly in dbt.
+- [Soda](https://soda.io): Open-source data reliability tool for monitoring, validating, and documenting data quality with SQL or Python [DSL (Domain-Specific Language)](https://en.wikipedia.org/wiki/Domain-specific_language).
 
 ## Other Notes
 
