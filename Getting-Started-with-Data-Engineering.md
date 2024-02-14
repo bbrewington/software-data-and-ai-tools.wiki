@@ -4,15 +4,22 @@
 
 **Why You Need It**: SQL is the foundational language for interacting with relational databases, which are the heart of storing and organizing structured data. Data engineers use SQL to query, extract, and manipulate data for various tasks like building pipelines and populating data warehouses.
 
-- Try out BigQuery (https://console.cloud.google.com/ – has pretty generous free tier)
-- Try out Snowflake (https://snowflake.com/ – has 14 day free trial)
+**Step 1: Learn SQL**
+- Start here - [SQL](https://roadmap.sh/sql)
+- Free BigQuery training: https://cloud.google.com/blog/topics/training-certifications/free-google-cloud-bigquery-training
+- Free Snowflake training: https://www.snowflake.com/en/resources/learn/training/
+
+**Step 2: Try using SQL**:
+- [BigQuery](https://console.cloud.google.com/) – has pretty generous free tier and lots of public datasets to query
+- [Snowflake](https://snowflake.com/) – has 14 day free trial
 
 ### Python
 
 **Why You Need It**: A versatile language widely used in data engineering for data cleaning, transformation, scripting, and automation. Its vast ecosystem of libraries like pandas, NumPy, and scikit-learn simplifies data analysis and manipulation. Also, pytest is an awesome framework for unit testing. You should be doing unit testing.
 
 - Go look at how other people do data viz: https://www.kaggle.com/code & 
-- [roadmap.sh > Python](https://roadmap.sh/python): The site roadmaps.sh is an incredible visual learning journey framework (kind of like [scikit-learn's Choose the right estimator](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)).  I've used this Python one, as well as these: [DevOps](https://roadmap.sh/devops), [AI & Data Scientist](https://roadmap.sh/ai-data-scientist), [MLOps](https://roadmap.sh/mlops), [SQL](https://roadmap.sh/sql), [Software Design & Architecture](https://roadmap.sh/software-design-architecture) 
+- [roadmap.sh > Python](https://roadmap.sh/python): The site roadmaps.sh is an incredible visual learning journey framework (kind of like [scikit-learn's Choose the right estimator](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html))
+  - I've used this Python one, as well as these: [DevOps](https://roadmap.sh/devops), [AI & Data Scientist](https://roadmap.sh/ai-data-scientist), [MLOps](https://roadmap.sh/mlops), [SQL](https://roadmap.sh/sql), [Software Design & Architecture](https://roadmap.sh/software-design-architecture) 
 - Al Sweigart’s books
   - [Automate The Boring Stuff With Python](https://www.automatetheboringstuff.com) - free online book that is an incredible resource for someone brand-new to Python (especially if they're a Windows user)
   - [Beyond The Boring Stuff With Python](https://inventwithpython.com/beyond/chapter0.html) - free online book; this is the "SQL" to Automate The Boring Stuff 🤓 - recommended reading for anyone wanting to learn Object-Oriented Programming in Python, among many more topics.  I treat this like "Python 102"
