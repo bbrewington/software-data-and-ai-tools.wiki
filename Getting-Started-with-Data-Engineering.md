@@ -30,7 +30,7 @@ And if you haven't read it yet, I'd start with Joe Reis & Matt Housley's book [F
 - Al Sweigart’s books
   - [Automate The Boring Stuff With Python](https://www.automatetheboringstuff.com) - free online book that is an incredible resource for someone brand-new to Python (especially if they're a Windows user)
   - [Beyond The Boring Stuff With Python](https://inventwithpython.com/beyond/chapter0.html) - free online book; this is the "SQL" to Automate The Boring Stuff 🤓 - recommended reading for anyone wanting to learn Object-Oriented Programming in Python, among many more topics.  I treat this like "Python 102"
-  - [Python Cookbook](https://www.oreilly.com/library/view/python-cookbook-3rd/9781449357337) - Bunch of worked examples showing how to do more advanced patterns in Python (ever wondered what the `*args, **kwargs` means?)
+- [Python Cookbook](https://www.oreilly.com/library/view/python-cookbook-3rd/9781449357337) - Bunch of worked examples showing how to do more advanced patterns in Python (ever wondered what the `*args, **kwargs` means?)
 - Go look at how other people do data viz: https://www.kaggle.com/code
 
 ### Orchestration
