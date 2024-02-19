@@ -11,7 +11,7 @@ And if you haven't read it yet, I'd start with Joe Reis & Matt Housley's book [F
 **Why You Need It**: SQL is the foundational language for interacting with relational databases, which are the heart of storing and organizing structured data. Data engineers use SQL to query, extract, and manipulate data for various tasks like building pipelines and populating data warehouses.
 
 **Step 1: Learn SQL**
-- Start here - [SQL](https://roadmap.sh/sql)
+- Start here - [roadmap.sh > SQL](https://roadmap.sh/sql)
 - Free BigQuery training: https://cloud.google.com/blog/topics/training-certifications/free-google-cloud-bigquery-training
 - Free Snowflake training: https://www.snowflake.com/en/resources/learn/training/
 - Free Databricks training: https://www.databricks.com/resources/webinar/learn-databricks-sql-from-the-experts
