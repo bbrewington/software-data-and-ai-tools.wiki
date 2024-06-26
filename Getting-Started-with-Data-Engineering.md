@@ -55,6 +55,7 @@ And if you haven't read it yet, I'd start with Joe Reis & Matt Housley's book [F
 Tools:
 
 - dbt (Data Build Tool): As mentioned in the ["Orchestration"](#Orchestration) section, dbt also plays a significant role in data quality. dbt's testing enables automatic verification of data integrity and freshness
+  - [Elementary Data's dbt Test Hub](https://www.elementary-data.com/dbt-test-hub): really nice interface for picking tests given a use case (e.g. Anomaly detection, Schema, Freshness, etc)
 - [Datafold](https://www.datafold.com): Track data changes, compare datasets, ensure code changes don't break things
   - Also offers free open-source tool [data-diff](https://www.datafold.com/open-source-data-diff) for table comparisons and migration testing
 - [Great Expectations](https://greatexpectations.io/): Framework for writing assertions about your data, promoting data testing, documentation, and profiling
@@ -69,27 +70,36 @@ Tools:
   - Free Webinars: https://tkmg.com/webinars/
   - Book, “The Outstanding Organization”: https://tkmg.com/books/the-outstanding-organization/  chapter 1 is free to download
 
-## 🚀 Content to Follow
+## 🚀 List of Content Creators to Follow
+
+### 📰 Blogs & Newsletters
+
+- [Aimpoint Digital Blog](https://www.aimpointdigital.com/blog): Learn from market-leading experts at Aimpoint: an analytics, data engineering, operations research, and Artificial Intelligence advisory and solution engineering firm
+- FUAAANG data blogs: [Meta (**F**acebook/Insta)](https://engineering.fb.com/category/data-infrastructure/), [**U**ber](https://www.uber.com/blog/new-york/data), (let me know if you find **A**pple's), [**A**mazon](https://aws.amazon.com/blogs/big-data/), [**A**irBnB](https://medium.com/airbnb-engineering/data/home), [**N**etflix](https://netflixtechblog.com/), [**G**oogle](https://research.google/blog/label/data-management/)
+- [Software Engineering Daily](https://softwareengineeringdaily.com/): because Data Engineering is a subset of Software Engineering ([come at me, bro](https://live.staticflickr.com/6045/6291774282_abd9ae0cce.jpg))
+- [benn.substack](https://benn.substack.com/): Benn Stancil has an absolutely unhinged style of writing, and keeps up with data industry, often poking fun at trends he sees.  Get ready to click through to 300 links per blog post (they're pretty fun references)
+- [Data Engineering Weekly](https://www.dataengineeringweekly.com/): Solid weekly breakdown of top stories & developments in data / AI space
+- [Data \[SQL\] Patterns](https://sqlpatterns.com/): Ergest Xheblati has some seriously innovative takes here...from metric trees, to root cause analysis, to data culture transformation
 
 ### 🎧 Podcasts
 
-- [Monday Morning Data Chat](https://open.spotify.com/show/3Km3lBNzJpc1nOTJUtbtMh?si=c4b6a8263ce34d33)
-- [Data Engineering Podcast](https://open.spotify.com/show/2iLvljRGVVIGlJshT5vNDS?si=5ebeeb4ca0154a8c)
-- [ML Ops Community Podcast](https://open.spotify.com/show/7wZygk3mUUqBaRbBGB1lgh?si=e665aa993b064a29) 
+- [Monday Morning Data Chat](https://open.spotify.com/show/3Km3lBNzJpc1nOTJUtbtMh?si=c4b6a8263ce34d33): Authors of "Fundamentals of Data Engineering" chat with data practitioners & leaders about all things data
+- [Data Engineering Podcast](https://open.spotify.com/show/2iLvljRGVVIGlJshT5vNDS?si=5ebeeb4ca0154a8c): has solid deep dives on DE topics, with lots of open source founder/contributor types
+- [ML Ops Community Podcast](https://open.spotify.com/show/7wZygk3mUUqBaRbBGB1lgh?si=e665aa993b064a29): Most chill tech-y podcast host you'll come across. Demetrios founded the [ML Ops Community](https://mlops.community) and this podcast has been amazing for keeping up with developments in the space (some say ML Ops is a subset of Data Engineering - [come at me, bro](https://live.staticflickr.com/6045/6291774282_abd9ae0cce.jpg))
 - [Joe Reis Show](https://open.spotify.com/show/3mcKitYGS4VMG2eHd2PfDN?si=9cc1d3f2ac9f4713)
 - [Wharton Moneyball Podcast](https://open.spotify.com/show/7euXqPldw3dB4gX0HP2J5H?si=2e50a50af84744c6)
 - [Experiencing Data with Brian T O’Neill](https://open.spotify.com/show/7wVvNYSGGicmX2Nb0XhLl9?si=39eb9a231c164b62)
 - [The Changelog: Software Development, Open Source](https://open.spotify.com/show/5bBki72YeKSLUqyD94qsuJ?si=6cdc8a2c48db4c3e)
 
-### 🎥 YouTube & :octocat: GitHub
+### 🎥 YouTube
 
-- [Tableau Tim](https://www.youtube.com/@TableauTim)
-- [SuperDataBrothers](https://www.youtube.com/@superdatabros)
-- [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp)
-- [Awesome List: Data Engineering](https://github.com/igorbarinov/awesome-data-engineering) (& [Awesome Lists generally](https://github.com/topics/awesome-list))
+- [Tableau Tim](https://www.youtube.com/@TableauTim): My colleague at Aimpoint - he puts out some incredible content, and will help you stay up to date with the Tableau & analytics ecosystem
+- [Andreas Kretz](https://www.youtube.com/@andreaskayy): Founder of [learndataengineering.com](https://www.learndataengineering.com)
+- [SuperDataBrothers](https://www.youtube.com/@superdatabros): Two guys who are actually brothers, with an excellent Mario visual theme.  They cover trends and tools in the BI space
 
-### 📰 Blogs
+### :octocat: GitHub
 
-- [Aimpoint Digital Blog](https://www.aimpointdigital.com/blog): Learn from market-leading experts at Aimpoint: an analytics, data engineering, operations research, and Artificial Intelligence advisory and solution engineering firm
-- FUAAANG data blogs: [Meta (**F**acebook/Insta)](https://engineering.fb.com/category/data-infrastructure/), [**U**ber](https://www.uber.com/blog/new-york/data), (let me know if you find **A**pple's), [**A**mazon](https://aws.amazon.com/blogs/big-data/), [**A**irBnB](https://medium.com/airbnb-engineering/data/home), [**N**etflix](https://netflixtechblog.com/), [**G**oogle](https://research.google/blog/label/data-management/)
-- [Software Engineering Daily](https://softwareengineeringdaily.com/): because Data Engineering is a subset of Software Engineering ([come at me, bro](https://live.staticflickr.com/6045/6291774282_abd9ae0cce.jpg))
+- [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp): Free open source data engineering learning, and keeps up pretty well with modern tooling (great place to get your hands on GCP, Docker, Airflow, dbt, dlt, Python, and Kafka)
+- [awesome-data-engineering](https://github.com/igorbarinov/awesome-data-engineering)
+- [awesome-dbt](https://github.com/Hiflylabs/awesome-dbt)
+- [Awesome Lists generally](https://github.com/topics/awesome-list)
