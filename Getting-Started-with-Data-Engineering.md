@@ -40,13 +40,13 @@ And if you haven't read it yet, I'd start with Joe Reis & Matt Housley's book [F
 
 **Why You Need It**: Data pipelines involve multiple steps and data sources. Orchestration tools help visualize, schedule, and automate these workflows, ensuring tasks run in the right order and at the right time - leading to higher trust in the end product. Data Engineering pipelines tend to be ["DAGs" (Directed Acyclic Graph)](https://en.wikipedia.org/wiki/Directed_acyclic_graph) - basically a left-to-right branching flow. Orchestrators manage DAGs to make sure everything runs successfully in order
 
-* [dbt (Data Build Tool)](http://www.getdbt.com): Write & schedule SQL transformations, test data integrity, document processes. Its core functionality allows you to write SQL code to transform your data and then schedule and automate these transformations
-* [Airbyte](https://airbyte.com): Consolidate data from various sources into one warehouse with pre-built connectors for databases, SaaS apps, and more
-* [Airflow](https://airflow.apache.org): Programmatically author, schedule, & monitor complex workflows
+- [dbt (Data Build Tool)](http://www.getdbt.com): Write & schedule SQL transformations, test data integrity, document processes. Its core functionality allows you to write SQL code to transform your data and then schedule and automate these transformations
+- [Airbyte](https://airbyte.com): Consolidate data from various sources into one warehouse with pre-built connectors for databases, SaaS apps, and more
+- [Airflow](https://airflow.apache.org): Programmatically author, schedule, & monitor complex workflows
   - See [Airflow Ecosystem](https://airflow.apache.org/ecosystem/) for options of hosted Airflow (hint, you're probably not going to want to host it yourself unless you want to go real deep into Software Engineering)
-* [Dagster](https://dagster.io): Open-source orchestrator for ML, analytics & ETL pipelines, prioritizing code quality & reusability
+- [Dagster](https://dagster.io): Open-source orchestrator for ML, analytics & ETL pipelines, prioritizing code quality & reusability
   - See this "Dagster vs. Others" page for their thoughts on when & why to use it: https://dagster.io/vs
-* [Prefect](https://prefect.io): Modern workflow management for complex tasks, emphasizing ease of use & reliability. Has dynamic workflow generation & execution - offers both cloud & on-premise options
+- [Prefect](https://prefect.io): Modern workflow management for complex tasks, emphasizing ease of use & reliability. Has dynamic workflow generation & execution - offers both cloud & on-premise options
 
 ### 🧹 Data Quality
 
@@ -84,7 +84,7 @@ Tools:
 
 ### 🎧 Podcasts
 
-- [Monday Morning Data Chat](https://open.spotify.com/show/3Km3lBNzJpc1nOTJUtbtMh?si=c4b6a8263ce34d33): Authors of "Fundamentals of Data Engineering" chat with data practitioners & leaders about all things data
+- [Monday Morning Data Chat](https://open.spotify.com/show/3Km3lBNzJpc1nOTJUtbtMh?si=c4b6a8263ce34d33): Authors of "Fundamentals of Data Engineering", Joe Reis & Matt Housley, chat with data practitioners & leaders about all things data
 - [Data Engineering Podcast](https://open.spotify.com/show/2iLvljRGVVIGlJshT5vNDS?si=5ebeeb4ca0154a8c): has solid deep dives on DE topics, with lots of open source founder/contributor types
 - [ML Ops Community Podcast](https://open.spotify.com/show/7wZygk3mUUqBaRbBGB1lgh?si=e665aa993b064a29): Most chill tech-y podcast host you'll come across. Demetrios founded the [ML Ops Community](https://mlops.community) and this podcast has been amazing for keeping up with developments in the space (some say ML Ops is a subset of Data Engineering - [come at me, bro](https://live.staticflickr.com/6045/6291774282_abd9ae0cce.jpg))
 - [Joe Reis Show](https://open.spotify.com/show/3mcKitYGS4VMG2eHd2PfDN?si=9cc1d3f2ac9f4713)
