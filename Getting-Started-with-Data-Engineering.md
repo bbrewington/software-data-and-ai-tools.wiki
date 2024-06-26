@@ -5,7 +5,7 @@ Welcome to the "Getting Started in Data Engineering" wiki! This guide is designe
 And if you haven't read it yet, I'd start with Joe Reis & Matt Housley's book [Fundamentals of Data Engineering](https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/).  That one tends to create lightbulb moments to see how everything fits together
 
 > [!TIP]
-> (Shameless plug) If any of this piques your interest, and you're looking for help at your company - head over to [Aimpoint Digital's Data Engineering & Infrastructure](https://www.aimpointdigital.com/services/data-engineering-infrastructure) page.  Drop us a line, and we'd love to see how we can help you get set up with modern data tooling & reliable data/AI infrastructure!
+> Just a shameless plug, by the way: If any of this piques your interest, or if you're looking for outside help on this topic, then head over to [Aimpoint Digital's Data Engineering & Infrastructure](https://www.aimpointdigital.com/services/data-engineering-infrastructure) page. Drop us a line! We'd love to help guide you in your data engineering journey!
 
 ## 🛠️ Languages & Tools
 
@@ -66,9 +66,10 @@ Tools:
 
 - [XKCD #1205: Is it worth the time?](https://xkcd.com/1205): As engineers, we tend to want to try new tools and make our own and our teams' lives easier and more efficient. In typical Randall Munroe fashion, this post is a bit tongue-in-cheek, but I've seriously found myself referencing this pretty often for thinking through whether "the juice is worth the squeeze"
 - [Atlanta Data Community](https://github.com/bbrewington/atlanta-data-community) – obviously a local resource, but if you're in some other location and want to contribute, I'm glad to rename the repo and make Atlanta a subfolder!  It's on GitHub...[fork & PR](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork) if you want 😁
+- Book, [Flow Engineering](https://www.amazon.com/gp/product/1950508455) by Steve Pereira & Andrew Davis: these guys NAILED it with this one.  As a Data Engineer, you'll run into lots of change management challenges.  This book gives you exact instructions for how to run a couple hour session with a cross-functional team to do "Value Stream Mapping" with a focus on tech/data.  Incredible resource 🤯
 - The Karen Martin Group has some really great resources on using "Lean" methodologies in an office setting
   - Free Webinars: https://tkmg.com/webinars/
-  - Book, “The Outstanding Organization”: https://tkmg.com/books/the-outstanding-organization/  chapter 1 is free to download
+  - Karen wrote the forward in above book Flow Engineering, and her book [The Outstanding Organization](https://tkmg.com/books/the-outstanding-organization/) is another great resource for systems thinking & operational excellence --> chapter 1 is free to download!
 
 ## 🚀 List of Content Creators to Follow
 
