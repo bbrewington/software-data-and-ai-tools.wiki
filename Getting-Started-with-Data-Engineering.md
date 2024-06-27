@@ -54,7 +54,7 @@ And if you haven't read it yet, I'd start with Joe Reis & Matt Housley's book [F
 
 Tools:
 
-- dbt (Data Build Tool): As mentioned in the ["Orchestration"](#Orchestration) section, dbt also plays a significant role in data quality. dbt's testing enables automatic verification of data integrity and freshness
+- dbt (Data Build Tool): As mentioned in the ["Orchestration"](#-orchestration) section, dbt also plays a significant role in data quality. dbt's testing enables automatic verification of data integrity and freshness
   - [Elementary Data's dbt Test Hub](https://www.elementary-data.com/dbt-test-hub): really nice interface for picking tests given a use case (e.g. Anomaly detection, Schema, Freshness, etc)
 - [Datafold](https://www.datafold.com): Track data changes, compare datasets, ensure code changes don't break things
   - Also offers free open-source tool [data-diff](https://www.datafold.com/open-source-data-diff) for table comparisons and migration testing
