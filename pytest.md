@@ -22,6 +22,7 @@ As data scientists & data engineers, we need to build an error-free, well-tested
 - [Pytest for dbt macros](https://pytest-dbt-core.readthedocs.io/en/latest/)
 - [Quick & Dirty Pytest Cookbook (by Felipe Zapata)](https://blog.esciencecenter.nl/a-quick-and-dirty-pytest-cookbook-58051a2980c3)
 - [pytest-docker-compose](https://pypi.org/project/pytest-docker-compose/): manages containers used in integration tests
+- [conveyordata/data-product-portal —> backend tests with pytest](https://github.com/conveyordata/data-product-portal/tree/main/backend/tests)
 - [pytest-eucalyptus](https://pypi.org/project/pytest-eucalyptus/): BDD plugin for pytest (parses Gherkin statements into test cases)
 - PyData talk: [Unit Testing for Data Scientists (Hanna Torrence)](https://www.youtube.com/watch?v=Da-FL_1i6ps)
   - [01:10](https://www.youtube.com/watch?v=Da-FL_1i6ps&t=70s) Outline of testing
